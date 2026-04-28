@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "VersionamentoCódigo": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
